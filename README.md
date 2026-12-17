@@ -13,7 +13,7 @@ bring your own files and code.
 
 ## Try Kenalku
 
-- **Live preview:** [kenalku.vercel.app](https://kenalku-me.vercel.app)
+- **Live preview:** [kenalku-mu.vercel.app](https://kenalku-mu.vercel.app)
 - Create an account, choose a design, customize your profile, and share your public page.
 
 ## Key features
